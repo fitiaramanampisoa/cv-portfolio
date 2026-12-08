@@ -15,7 +15,7 @@ body {
 .pages {
     display: grid;
     grid-template-columns: 64fr 36fr;   /* CV large | portfolio étroit */
-    grid-template-rows: 300px auto 300px;  /* 200px = espace en haut ET en bas du CV */
+    grid-template-rows: 300px auto 300px;  /* 300px = espace en haut ET en bas du CV */
     column-gap: 50px;
     row-gap: 0;
     align-items: start;
